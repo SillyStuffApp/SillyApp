@@ -3,6 +3,30 @@
   "note": "Silly App's list of updates (made when publishing).",
   "releases": [
     {
+      "tag_name": "v2.2.5",
+      "published_at": "2026-12-14T06:54:57Z",
+      "html_url": "https://github.com/SillyStuffApp/SillyApp/releases/tag/v2.2.5",
+      "body": "Silly App 2.2.5\n\n<!-- silly-build:bb480ddd4a81 -->",
+      "assets": [
+        {
+          "name": "SillyApp-2.2.5-guest.sillyupdate",
+          "label": "Silly App 2.2.5 (Guest)",
+          "size": 3196543,
+          "created_at": "2026-12-14T06:54:58Z",
+          "updated_at": "2026-12-14T06:55:00Z",
+          "browser_download_url": "https://github.com/SillyStuffApp/SillyApp/releases/download/v2.2.5/SillyApp-2.2.5-guest.sillyupdate"
+        },
+        {
+          "name": "SillyApp-2.2.5-visp.sillyupdate",
+          "label": "Silly App 2.2.5 (VISP)",
+          "size": 3192381,
+          "created_at": "2026-12-14T06:55:00Z",
+          "updated_at": "2026-12-14T06:55:02Z",
+          "browser_download_url": "https://github.com/SillyStuffApp/SillyApp/releases/download/v2.2.5/SillyApp-2.2.5-visp.sillyupdate"
+        }
+      ]
+    },
+    {
       "tag_name": "v2.2.4",
       "published_at": "2026-12-13T09:11:04Z",
       "html_url": "https://github.com/SillyStuffApp/SillyApp/releases/tag/v2.2.4",
@@ -641,7 +665,7 @@
       "2.0.9"
     ],
     "issued": "2026-11-08T05:38:40Z",
-    "signature": "8xXm8rvprx47/Z1Luuna/cLOa9e7H9jC9uUBU7YIP1xVN4ckhy8kxTPAvnhxiCZ+x/u5VuHJlu3GrXQqnHf3OA=="
+    "signature": "511As1c4gXq1KXAxBaGk75A4+8CDAuZpo5baqylCgA8r/ojM+DmlatZue4+D/fKWNAg88HxXcHI1FcLG/UJf2g=="
   }
 }
 
